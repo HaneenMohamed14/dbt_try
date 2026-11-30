@@ -1,0 +1,28 @@
+[0m00:31:00.849933 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021F74FB8A10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021F73245A30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021F73474EC0>]}
+
+
+============================== 00:31:00.871067 | 66fb08a9-f7ea-46c0-96f5-94d590dbd52d ==============================
+[0m00:31:00.871067 [info ] [MainThread]: Running with dbt=1.12.7
+[0m00:31:00.875075 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Compu House\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt init --skip-profile-setup jobmarket_dbt', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m00:31:01.077936 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Compu House\.dbt
+[0m00:31:01.093952 [debug] [MainThread]: Starter project path: C:\Users\Compu House\Documents\dbt_try\.venv-dbt\Lib\site-packages\dbt\include\starter_project
+[0m00:31:01.134162 [info ] [MainThread]: Your new dbt project "jobmarket_dbt" was created!
+Initialized new project in C:\Users\Compu House\Documents\dbt_try\jobmarket_dbt\jobmarket_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m00:31:01.136098 [debug] [MainThread]: Command `dbt init` succeeded at 00:31:01.136098 after 0.50 seconds
+[0m00:31:01.137092 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021F74FEFE30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021F72D7FBF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021F734543E0>]}
+[0m00:31:01.138057 [debug] [MainThread]: Flushing usage events
+[0m00:31:02.347512 [debug] [MainThread]: An error was encountered while trying to flush usage events
