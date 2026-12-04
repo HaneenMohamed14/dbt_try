@@ -19,7 +19,6 @@ flowchart LR
     D --> E[("SQL Server<br/>raw.job_market")]
     E --> F["dbt silver<br/>one clean row per job"]
     F --> G["dbt gold<br/>star schema"]
-    G --> H["Power BI<br/>dashboard"]
 ```
 
 | Layer | Schema | Built by | What it holds |
