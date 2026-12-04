@@ -35,7 +35,7 @@ Python (pandas, pyarrow, SQLAlchemy, pyodbc) · SQL Server · dbt (dbt-sqlserver
 
 ## Data
 
-- **Source:** Google Jobs search results for "data analyst" (United States). _Add the link to the original dataset here._
+- **Source:** Google Jobs search results for "data analyst" (United States)._
 - **Size after cleaning:** 61,732 rows, 30 columns.
 - The raw file is **not included** in this repo because of its size (see `.gitignore`).
 
