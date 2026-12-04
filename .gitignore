@@ -1,1 +1,4 @@
+data/
 .venv-dbt/
+logs/
+target/
